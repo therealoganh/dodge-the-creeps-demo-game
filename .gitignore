@@ -1,3 +1,16 @@
-# Godot 4+ specific ignores
+# Godot
+.import/
+*.import
+*.import/
+*.godot.import
 .godot/
-/android/
+.mono/
+*.tmp
+*.log
+
+# UID / Metadata that shouldn’t be versioned
+*.uid
+
+# OS / Editor
+.DS_Store
+Thumbs.db
